@@ -1253,6 +1253,11 @@ Lleva 3 clases a propósito: así le gana al hover y a la regla de pantallas chi
   font-size: 14px;
 }
 
+.footer-derechos {
+  display: block;       /* pasa a la línea de abajo */
+  font-size: 0.9em;     /* más pequeño que el texto de arriba */
+}
+
 /* Frase central */
 .footer-frase {
   margin: 0;
